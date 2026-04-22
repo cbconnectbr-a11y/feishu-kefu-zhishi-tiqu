@@ -24,7 +24,8 @@ APP_SECRET = os.environ.get("FEISHU_APP_SECRET", "8Y5TxE2v3WFmMJ4eVEeYzbJjLVdgDN
 CHAT_GROUPS = {
     'CBC004': 'oc_8db7befe45b123b77b958680ed81dcea',
     'CBC006': 'oc_0166622dbb023561e492924a38920c15',
-    'CBC008': 'oc_5cc2ded63967c47fd93ea22c1e3e5aeb'
+    'CBC008': 'oc_5cc2ded63967c47fd93ea22c1e3e5aeb',
+    '多客智能客服': 'oc_37ab045e7c51bd4d78f3f26dccca10d8'
 }
 
 def get_lark_client():
